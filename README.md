@@ -105,3 +105,7 @@ binds to 127.0.0.1 only. The git repository contains code only:
 `.gitignore` excludes the corpus folder, index database, local
 config and model files, so private data cannot be committed by
 accident.
+
+## Licence
+
+MIT — see [LICENSE](LICENSE). Copyright (c) 2026 LenaOS Team / Jeff Davies.
