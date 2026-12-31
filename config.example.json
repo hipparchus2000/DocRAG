@@ -1,0 +1,9 @@
+{
+  "root": "C:\\doc",
+  "llm_backend": "llamacpp",
+  "llm_model": "Qwen3.5-2B-Q4_K_M",
+  "embed_provider": "hash",
+  "ollama_url": "http://127.0.0.1:11434",
+  "llamacpp_url": "http://127.0.0.1:8080",
+  "top_k": 4
+}

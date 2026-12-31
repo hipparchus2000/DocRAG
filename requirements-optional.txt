@@ -1,0 +1,4 @@
+# DocRAG itself needs only the Python standard library.
+# Install this only if you want PDF text extraction:
+#   py -m pip install -r requirements-optional.txt
+pypdf>=4.0

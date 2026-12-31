@@ -1,0 +1,14 @@
+# Private data never leaves the PC: no corpus, index or config in git
+config.json
+*.sqlite
+*.sqlite-*
+index/
+doc/
+corpus/
+*.gguf
+__pycache__/
+*.pyc
+fire.py
+corpus_test.py
+fire-result.txt
+corpus-result.txt
